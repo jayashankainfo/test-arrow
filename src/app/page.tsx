@@ -5,28 +5,64 @@ import Products from "../components/Products";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 
-<script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{
-    __html: JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "FoodEstablishment",
-      "name": "Arrow Foods",
-      "image": "https://www.arrowfoods.online/.hero-food.jpg", // Change to a valid asset path
-      "description": "The best homemade traditional foods in Kalutara, Sri Lanka. Famous for Chicken Sambol, Fish Ambulthiyal, and Kiri Toffee.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Kalutara",
-        "addressCountry": "LK"
-      },
-      "url": "https://www.arrowfoods.online",
-      "servesCuisine": "Sri Lankan Traditional"
-    })
-  }}
-/>
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#FAF8F5] text-[#3E2723] selection:bg-[#3E2723] selection:text-[#FAF8F5] antialiased scroll-smooth">
+      
+      {/* High-Authority Local Business Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FoodEstablishment",
+            "@id": "https://www.arrowfoods.online/#organization",
+            "name": "Arrow Foods",
+            "url": "https://www.arrowfoods.online",
+            "logo": "https://www.arrowfoods.online/icon.png",
+            "image": [
+              "https://www.arrowfoods.online/hero-food.jpg",
+              "https://www.arrowfoods.online/opengraph-image.png"
+            ],
+            "description": "The best homemade traditional foods in Kalutara, Sri Lanka. Famous for premium micro batch production of Chicken Sambol, Fish Ambulthiyal, and Kiri Toffee.",
+            "telephone": "+94703872325",
+            "priceRange": "$$",
+            "servesCuisine": "Traditional Sri Lankan",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Kalutara",
+              "addressRegion": "Western Province",
+              "postalCode": "12000",
+              "addressCountry": "LK"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 6.5854,
+              "longitude": 79.9607
+            },
+            "openingHoursSpecification": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+              ],
+              "opens": "08:00",
+              "closes": "20:00"
+            },
+            "areaServed": [
+              { "@type": "AdministrativeArea", "name": "Kalutara" },
+              { "@type": "AdministrativeArea", "name": "Western Province" },
+              { "@type": "AdministrativeArea", "name": "Sri Lanka" }
+            ]
+          })
+        }}
+      />
+
       <Header />
       
       <main className="relative overflow-hidden">
@@ -43,8 +79,6 @@ export default function Home() {
             
             {/* Left Column: Typographic Presentation Workspace */}
             <div className="lg:col-span-7 space-y-8 text-left">
-             
-
               <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight text-[#3E2723] leading-[1.05] animate-[fadeInUp_0.8s_ease-out_0.2s_forwards]">
                 Taste The Pure <br />
                 <span className="text-[#8D6E63] font-normal italic font-serif relative">
@@ -134,7 +168,6 @@ export default function Home() {
           </div>
         </section>
         
-
         {/* Dynamic Structural Segment Compositions */}
         <div className="space-y-6">
           <About />

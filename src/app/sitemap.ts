@@ -1,7 +1,8 @@
 import { MetadataRoute } from 'next';
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = 'https://arrowfoods.lk'; // Swap with your live domain
+export default function sitemap(): MetadataRoute.Sitemap {
+  // Synchronized with your global metadataBase domain
+  const baseUrl = 'https://www.arrowfoods.online'; 
 
   return [
     {
@@ -10,6 +11,23 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'daily',
       priority: 1.0,
     },
-    // If you add dynamic pages later (e.g., /products/chicken-sambol), they loop in here
+    {
+      url: `${baseUrl}/#products`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/#about`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.5,
+    },
+    {
+      url: `${baseUrl}/#contact`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.5,
+    },
   ];
 }
