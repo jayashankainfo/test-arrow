@@ -32,14 +32,14 @@ export const metadata: Metadata = {
     "best clean foods kalutara",
     "sri lankan traditional catering"
   ],
-  authors: [{ name: "Arrow Foods", url: "http://www.arrowfoods.online" }],
+  authors: [{ name: "Arrow Foods", url: "https://www.arrowfoods.online" }],
   creator: "Arrow Foods",
   publisher: "Arrow Foods",
 
   openGraph: {
     title: "Arrow Foods | Best Homemade Foods in Kalutara",
     description: "Looking for the best foods in Kalutara? Experience premium, traditional homemade Sri Lankan delicacies made with 100% natural ingredients.",
-    url: "http://www.arrowfoods.online",
+    url: "https://www.arrowfoods.online",
     siteName: "Arrow Foods",
     locale: "en_LK",
     type: "website",
@@ -95,14 +95,14 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "FoodEstablishment",
-              "@id": "http://www.arrowfoods.online/#organization",
+              "@id": "https://www.arrowfoods.online/#organization",
               "name": "Arrow Foods",
-              "url": "http://www.arrowfoods.online",
-              "logo": "http://www.arrowfoods.online/icon.png",
-              "image": "http://www.arrowfoods.online/products/chicken-sambol.jpg",
+              "url": "https://www.arrowfoods.online",
+              "logo": "https://www.arrowfoods.online/icon.png",
+              "image": "https://www.arrowfoods.online/products/chicken-sambol.jpg",
               "description": "Widely recognized for serving the best homemade foods in Kalutara. Specialized in traditional micro-batch production of premium Chicken Sambol, Fish Ambulthiyal, and authentic Kiri Toffee.",
               "telephone": "+94703872325",
-              "priceRange": "$$",
+              "priceRange": "$$", 
               "servesCuisine": "Traditional Sri Lankan",
               "address": {
                 "@type": "PostalAddress",

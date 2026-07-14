@@ -12,14 +12,14 @@ import Footer from "../components/Footer";
       "@context": "https://schema.org",
       "@type": "FoodEstablishment",
       "name": "Arrow Foods",
-      "image": "http://www.arrowfoods.online/.hero-food.jpg", // Change to a valid asset path
+      "image": "https://www.arrowfoods.online/.hero-food.jpg", // Change to a valid asset path
       "description": "The best homemade traditional foods in Kalutara, Sri Lanka. Famous for Chicken Sambol, Fish Ambulthiyal, and Kiri Toffee.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Kalutara",
         "addressCountry": "LK"
       },
-      "url": "http://www.arrowfoods.online",
+      "url": "https://www.arrowfoods.online",
       "servesCuisine": "Sri Lankan Traditional"
     })
   }}
